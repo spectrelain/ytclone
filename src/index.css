@@ -1,0 +1,17 @@
+
+
+/* roboto google font  */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* tailwind css document recommended  */
+@import "tailwindcss";
+
+@theme {
+  --font-roboto: "Roboto", sans-serif;
+}
+
+/* Global dark background */
+html, body, #root {
+  background-color: #121212;
+  min-height: 100%;
+}
